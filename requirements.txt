@@ -1,0 +1,5 @@
+streamlit>=1.68.0
+supabase>=2.34.1
+psycopg[binary]>=3.3.10
+psycopg-pool>=3.3.4
+streamlit-cookies-controller==0.0.4
